@@ -7,7 +7,7 @@ If you experience any problems contact line-managers and or support desk to reso
 ----------
 
 **Tortoise Git Extension for Visual Studio** can be installed via the Tools | Extensions and Updates |online (Search for Tortoise Git) menu 
-![Tortoise Git Extension](https://github.com/PatriciaMalone/GitDocumentation.wiki/images/TGitExt.png)
+
 ----------
 
 [Home](Home)
