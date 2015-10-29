@@ -5,6 +5,15 @@
 * [Local File Structure](LocalFiles)
 
 ### Common Git Tasks###
-Cloning from Github
+* Cloning from Github
+* Master, Dev and Feature
+* Creating Feature Branches
+* The code review process
+* The release process
+* The 'Hotfix' process
 
-###
+###Common mistakes and how to correct them###
+* [Mistakes and corrections](Mistakes)
+
+### Frequently Asked Questions###
+*[FAQ](FAQ)
