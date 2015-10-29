@@ -33,7 +33,7 @@ It is titled **HTTPS** clone URL. There is an option to copy it to the clipboard
 
 ###GitBash###
 * Open a GitBash Command line box in the directory that you wish to clone the repository to. (Local directory)
-* Type git clone <url>. Where <url> is the URL of the desired repository.
+* Type git clone &lt;url&gt;. Where &lt;url&gt; is the URL of the desired repository.
 
 ###Visual Studio###
 
