@@ -5,7 +5,7 @@
 * [Local File Structure](LocalFiles)
 
 ### Common Git Tasks###
-* Cloning from Github
+* [Cloning from Github](Cloning)
 * Master, Dev and Feature
 * Creating Feature Branches
 * The code review process
