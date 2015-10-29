@@ -12,6 +12,24 @@
 
 ***
 
-[GitBash, and GitGUI](https://git-scm.com/) GitBash is a command line tool for windows. Allows you to interact with a repository from a command line. Cons: Takes a long time to become familiar with the options. Pros: Exposes an extensive array of commands not generally available from GUI interfaces. (Mostly are rarely used). GitGUI is a GUI interface for git.  Can generate graphs of the current repository state providing insights into what to do next. Cons: Not the most beautiful interface, and is closer to command line than true GUI. Pros: Very useful for visualising repository state.
+[GitBash, and GitGUI, (Git for Windows)](https://git-scm.com/) GitBash is a command line tool for windows. Allows you to interact with a repository from a command line. Cons: Takes a long time to become familiar with the options. Pros: Exposes an extensive array of commands not generally available from GUI interfaces. (Mostly are rarely used). GitGUI is a GUI interface for git.  Can generate graphs of the current repository state providing insights into what to do next. Cons: Not the most beautiful interface, and is closer to command line than true GUI. Pros: Very useful for visualising repository state.
+
+***
+
+[Tortoise Git](https://tortoisegit.org/download/)
+Tortoise Git is a flavour of Git that gives fine control through a GUI interface of advanced Git commands. Its also provides integration in Visual Studio 2013 via the Tortoise Git extension.   
+
+***
+
+Tortoise Git extension (TGIT) for Visual Studio, also available through Visual studio 2013 menu Tools | Extensions and Updates |online (Search for Tortoise Git)
+
+TM - insert image here
+
+***
+Minimum install for Visual Studio Integration
+
+* Git for windows
+* Tortoise Git
+* Tortoise Git extension 
 
 [Home](Home)
