@@ -11,6 +11,8 @@ Maintain case sensitivity in all directory names. This is specific to ePortal be
 
 Each sub directory will be a target location for an appropriate Git repository
 
+Once cloned all the repositories will contain a Netbeans project which can be opened in the IDE.
+
 ### C++ Projects###
 
 [Home](Home)
