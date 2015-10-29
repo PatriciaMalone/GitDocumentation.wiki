@@ -15,6 +15,10 @@ It is titled **HTTPS** clone URL. There is an option to copy it to the clipboard
  
 ###Netbeans###
 
+* From within the Netbeans IDE, Select the Team-->Git-->Clone Menu option.
+* Supply the repository URL, and choose where to clone the repository into.
+*
+
 ###GitGui###
 
 ###GitBash###
