@@ -1,6 +1,6 @@
-# Description of recommended file structure for holding local repositories#
+## Description of recommended file structure for holding local repositories##
 
-## ePortal Projects##
+### ePortal Projects###
 
 Maintain case sensitivity in all directory names. This is specific to ePortal because of certain project dependencies that will be created in Netbeans.
 
@@ -11,4 +11,6 @@ Create one sub directory in Utils called DataserverTools
 
 Each sub directory will be a target location for an appropriate Git repository
 
-## C++ Projects##
+### C++ Projects###
+
+[Home](Home)
