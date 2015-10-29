@@ -25,7 +25,15 @@ It is titled **HTTPS** clone URL. There is an option to copy it to the clipboard
 
 ###GitGui###
 
+* Start GitGui.
+* Choose Clone Existing Repository.
+* Enter the Repository URL to Source location field.
+* Select where to clone the repository into. (Local directory)
+* Click Clone.
+
 ###GitBash###
+* Open a GitBash Command line box in the directory that you wish to clone the repository to. (Local directory)
+* Type git clone <url>. Where <url> is the URL of the desired repository.
 
 
 ###Visual Studio###
