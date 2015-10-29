@@ -27,6 +27,20 @@ It is titled **HTTPS** clone URL. There is an option to copy it to the clipboard
 
 ###GitBash###
 
+
 ###Visual Studio###
 
+Each repository in GitHub will have an edit box that will give you the URL from which you can clone the repository
+[[/images/GitHubClone.png]]
+
+You will need this URL to clone the repository.
+
+
+In Visual Studio, on the Team Explorer tab
+
+* click on the connect button (plug icon at the top), this will give you a list of available repositories, since we are starting we need to clone the repository. 
+* Click the clone link, and enter the URL copied from GitHub to the yellow edit box, and enter the local directory where you want to clone the repository to, below this.
+*  Once this is done click the Clone button. 
+
+[[/images/VSClone.png]]
 [Home](Home)
