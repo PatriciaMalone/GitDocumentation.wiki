@@ -6,7 +6,7 @@
 
 ### Common Git Tasks###
 * [Cloning from Github](Cloning)
-* Master, Dev and Feature
+* [Master, Dev(elop) and Feature Branches- GitFlow](GitFlow) 
 * Creating Feature Branches
 * The code review process
 * The release process
