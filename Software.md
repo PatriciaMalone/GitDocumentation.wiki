@@ -1,6 +1,6 @@
 # Recommended Software#
 
- ###_None of this software is mandatory, pick and choose what is relevant to you._###
+ ### _None of this software is mandatory, pick and choose what is relevant to you._ ###
 
 [GitHub Desktop](https://desktop.github.com/) Designed and implemented by GitHub. Provides basic desktop interaction through a GUI interface. Cons: Hides many of the more powerful options in Git. Pros: Hides many of the more powerful options in Git.
 
