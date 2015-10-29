@@ -16,14 +16,13 @@
 
 ***
 
-[Tortoise Git](https://tortoisegit.org/download/)
+[Tortoise Git](https://tortoisegit.org)
 Tortoise Git is a flavour of Git that gives fine control through a GUI interface of advanced Git commands. Its also provides integration in Visual Studio 2013 via the Tortoise Git extension.   
 
 ***
 
 Tortoise Git extension (TGIT) for Visual Studio, also available through Visual studio 2013 menu Tools | Extensions and Updates |online (Search for Tortoise Git)
 
-TM - insert image here
 
 ***
 Minimum install for Visual Studio Integration
