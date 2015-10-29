@@ -4,3 +4,5 @@
 2. [Installation](Installation)
 
 ## Common Git Tasks##
+Cloning from Github
+
