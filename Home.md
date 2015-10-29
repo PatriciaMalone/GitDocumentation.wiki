@@ -16,4 +16,4 @@
 * [Mistakes and corrections](Mistakes)
 
 ### Frequently Asked Questions###
-*[FAQ](FAQ)
+* [FAQ](FAQ)
