@@ -1,5 +1,6 @@
 # Git Process Documentation#
 ## Getting Started##
-[Download Software](Software)
-Installation
-## Common Git Tasks
+1. [Download Software](Software)
+2. [Installation](Installation)
+
+## Common Git Tasks##
