@@ -1,9 +1,10 @@
 # Git Process Documentation#
-## Getting Started##
-1. [Download Software](Software)
-2. [Installation](Installation)
-3. [Local File Structure](LocalFiles)
+### Getting Started###
+* [Download Software](Software)
+* [Installation](Installation)
+* [Local File Structure](LocalFiles)
 
-## Common Git Tasks##
+### Common Git Tasks###
 Cloning from Github
 
+###
