@@ -4,7 +4,7 @@
 
 ***
 
-[GitHub Desktop](https://desktop.github.com/) Designed and implemented by GitHub. Provides basic desktop interaction through a GUI interface. Cons: Hides many of the more powerful options in Git. Pros: Hides many of the more powerful options in Git.
+[GitHub Desktop](https://desktop.github.com/) Designed and implemented by GitHub. Provides basic desktop interaction through a GUI interface. Cons: Hides many of the more powerful options in Git. Feature set is quite limited. Pros: Hides many of the more powerful options in Git.
 
 ***
 
