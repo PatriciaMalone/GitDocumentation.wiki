@@ -3,3 +3,10 @@ We will be using the GitFlow workflow, the basics of which can be found here
 
  [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/ "GitFlow")
 
+Gitflow is a process that allows Software Development Teams to produce high quality output in a distributed environment.
+
+To implement Gitflow the repository has a structure imposed on it. The repository is created and two major branches are created, Master and Dev (Development).
+
+Essentially all software releases are built from code in the master branch. Almost all active development is carried out in the dev branch.
+
+[Home](Home)
