@@ -9,6 +9,6 @@ To implement Gitflow the repository has a structure imposed on it. The repositor
 
 Essentially all software releases are built from code in the master branch. Almost all active development is carried out in the dev branch.
 
-We will implement a process involving feature branches. Feature branches will contain (Normally) a coding solution for a single issue. The feature branch will be named after the issue number for clarity.
+We will implement a process involving feature branches. Feature branches will contain (Normally) a coding solution for a single issue. The feature branch will be named after the issue number for clarity. Feature branches are derived from the dev branch. Feature branches keep work isolated from the main dev branch reducing the risk of breaking builds. Before a feature branch is integrated into dev a code review process is completed. 
 
 [Home](Home)
