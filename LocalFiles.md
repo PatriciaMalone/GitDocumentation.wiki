@@ -9,7 +9,7 @@ Maintain case sensitivity in all directory names. This is specific to ePortal be
 * Create two sub directories under HEFE and two under Sch called api and eportal
 * Create one sub directory in Utils called DataserverTools
 
-![File Structure](https://github.com/PatriciaMalone/GitDocumentation.wiki/images/FileStructure.jpg)
+[[images/FileStructure.jpg]]
 
 Each sub directory will be a target location for an appropriate Git repository
 
