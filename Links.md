@@ -8,6 +8,8 @@
 
 * [Gitflow Workflow | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) Learn the concepts of the Gitflow process
 
+*  [http://nvie.com/posts/a-successful-git-branching-model/](http://nvie.com/posts/a-successful-git-branching-model/ "GitFlow")
+
 * [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4&list=PL48_jCG_XgHfakTc7HdbeRfCV1hZvENGA) Don't let the title put you off. The video explains how Git works internally and the concepts Git uses with the aid of some childrens building tools and post it notes. Note: it is a long video, the pace is a little slow at times but it gets the message across.
 
 
