@@ -3,6 +3,7 @@
 * [Download Software](Software)
 * [Installation](Installation)
 * [Local File Structure](LocalFiles)
+* [Familiarise yourself with Git](LearnGit)
 
 ### Common Git Tasks###
 * [Cloning from Github](Cloning)
