@@ -4,10 +4,6 @@
 
 ***
 
-[GitHub Desktop](https://desktop.github.com/) Designed and implemented by GitHub. Provides basic desktop interaction through a GUI interface. Cons: Hides many of the more powerful options in Git. Feature set is quite limited. Pros: Hides many of the more powerful options in Git.
-
-***
-
 [Netbeans](https://netbeans.org/downloads/) Netbeans IDE includes powerful integrated plugin for Git. Option of first class JIRA plugin when JIRA is made available. Cons: Not the preferred C++ editor. Pros: excellent support for Git.
 
 ***
@@ -30,5 +26,10 @@ Minimum install for Visual Studio Integration
 * Git for windows
 * Tortoise Git
 * Tortoise Git extension 
+
+***
+
+[GitHub Desktop](https://desktop.github.com/) Designed and implemented by GitHub. Provides basic desktop interaction through a GUI interface. Cons: Hides many of the more powerful options in Git. Feature set is quite limited. Pros: Hides many of the more powerful options in Git.
+
 
 [Home](Home)
