@@ -4,6 +4,6 @@ Holder for mistakes and corrections
 
 * [Reverting the latest Commit](Revert) (Immediate, prior to any other commits in the active branch, "Undo")
 
-* [Reverting to a previous Commit](RevertToPrevious) Reverting to a previous version.
+* [Reverting a file or files to the state in a previous commit](RevertToPrevious).
 
 [Home](Home)
