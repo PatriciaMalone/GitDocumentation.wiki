@@ -6,6 +6,10 @@ Git allows reverting the last commit in the following ways:
 
 ### Netbeans###
 
+[[images/NBGitRevertCommit.png]]
 
+Choose which branch and commit to revert.
+
+[[images/NBGitRevertCommit2.png]]
 
 [Home](Home)
