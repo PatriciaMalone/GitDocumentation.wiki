@@ -8,7 +8,7 @@ Select a file, right click to see Git history. A Screen with the commits that th
 
 [[images/NBGitShowHistory.png]]
 
-Select teh version of the file you wish to retrieve.
+Select the version of the file you wish to retrieve.
 
 [[images/NBSelectFromHistory.png]]
 
@@ -16,5 +16,6 @@ Right click on the selected file history, Choose revert file. The file will be i
 
 [[images/NBRightClickHistory.png]]
 
+You can choose to revert all or part of the committed changes by selecting multiple files.
 
 [Home](Home)
