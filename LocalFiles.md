@@ -9,6 +9,8 @@ Maintain case sensitivity in all directory names. This is specific to ePortal be
 * Create two sub directories under HEFE and two under Sch called api and eportal
 * Create one sub directory in Utils called DataserverTools
 
+[[images/FileStructure.jpg]]
+
 Each sub directory will be a target location for an appropriate Git repository
 
 Once cloned all the repositories will contain a Netbeans project which can be opened in the IDE.
