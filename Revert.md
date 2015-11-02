@@ -8,7 +8,7 @@ Git allows reverting the last commit in the following ways:
 
 [[images/NBGitRevertCommit.png]]
 
-Choose which branch and commit to revert.
+Choose which branch the commit should be reverted from. This adds a new commit to the history.
 
 [[images/NBGitRevertCommit2.png]]
 
