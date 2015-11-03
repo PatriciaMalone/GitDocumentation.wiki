@@ -1,6 +1,6 @@
 ## Code Review Process##
 
-### Visual Studio###
+### GitHub via Browser###
 
 Create pull request
 [[images/CreatePullRequest.png]]
