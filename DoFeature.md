@@ -15,7 +15,7 @@ Make some changes and when ready to commit. Use the Team menu to 'Show Changes'.
 
 When ready to commit add a meaningful message.
 
-[[images/NBCommitMessage.PNG]]
+[[images/NBCommitMessage.png]]
  
 ###Visual Studio###
 
