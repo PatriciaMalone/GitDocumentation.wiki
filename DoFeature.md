@@ -16,7 +16,23 @@ Make some changes and when ready to commit. Use the Team menu to 'Show Changes'.
 When ready to commit add a meaningful message.
 
 [[images/NBCommitMessage.png]]
- 
+
+Prior to pushing feature to GitHub origin. Switch to dev branch.
+
+[[images/NBPullOriginDev.png]]
+
+Switch to feature branch and merge with dev
+
+[[images/NBMergeDev.png]]
+
+Push the feature branch to Origin\feature
+
+[[images/NBPushMenu.png]]
+
+[[images/NBPushSelect.png]]
+
+Go to GitHub to do [Code review process](CodeReview)
+
 ###Visual Studio###
 
 Inside Visual Studio Tortoise Git will help implement [GitFlow](GitFlow). If the Tortoise Git Extension is [installed](Installation) and the current project is under source control the TGIT menu items will become enabled.
