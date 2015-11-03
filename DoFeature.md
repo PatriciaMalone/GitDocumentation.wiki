@@ -3,7 +3,11 @@
  
 ###Netbeans###
 
+Create a new branch off dev using the menu option. Name the branch after an Issue that is assigned to you. Try to keep one issue per branch unless unavoidable.
+
 [[images/NBBranch.png]]
+
+[[images/NBCreateBranch.png]]
  
 ###Visual Studio###
 
