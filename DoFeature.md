@@ -12,6 +12,10 @@ Create a new branch off dev using the menu option. Name the branch after an Issu
 Make some changes and when ready to commit. Use the Team menu to 'Show Changes'. A list of changed/added files is displayed in an output tab. Note the grey '[Issue101]' marker a the head of the source tree that indicates the current branch. The blue markers in the source tree that indicate a file has changed in or below the marked tree. The grey '[-/A]' marker after the file name that indicates an added file. The grey '[-/M]' marker after the file name that indicates a modified file.
 
 [[images/NBShowChanges.PNG]]
+
+When ready to commit add a meaningful message.
+
+[[images/NBCommitMessage.PNG]]
  
 ###Visual Studio###
 
