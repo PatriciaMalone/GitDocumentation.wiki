@@ -1,21 +1,26 @@
 ## Code Review Process##
 
-### GitHub via Browser###
+_The following interactions are achieved in a browser viewing the project GitHub_
 
-Create pull request
+### Create a pull request##
+
+Navigate to the development branch to initiate a pull request.
+
+Click on the 'Compare & pull request button'.
+
 [[images/CreatePullRequest.png]]
 
-Assign reviewers via '@' tag in the comment fields and assign one reviewer via the 'Assignee' link on the RHS
+Assign one reviewer via the 'Assignee' link on the right hand side of the screen. Assign additional reviewers via '@' tag in the comment fields. If you type '@' in the comment field, a drop down list of contributors to the project is automatically presented. 
 
 [[images/OpenPullRequest.png]]
 
-The Reviewers will received an email notification requesting a code review. 
+The reviewers will received an email notification requesting a code review. 
 
-The reviewers can either Pull the feature from GitHub or  can do the comparison on GitHub. 
+The for simple cases reviewers can do the comparison on GitHub. For more complex cases the reviewer will pull the feature from the branch on GitHub and use their local IDE to carry out the review . 
 
-The review can add comments on GitHub, if more code is required the developer may add more code, fix code locally, and commit again, and push again to GitHub.
+The reviewer can add comments on GitHub. All comments are notified to the developer automatically via email. If more work is required the developer can make changes, fix code locally, and commit to the local feature branch, and push again to GitHub.
 
-Once the code review process is complete, the  feature can be merged into the develop branch on GitHub.
+When the code review process is complete, the  feature can be merged into the develop branch on GitHub.
 
 [[images/BeforeMergePullRequest.png]].
 
@@ -23,7 +28,7 @@ Add a commit message and confirm merge.
 
 [[images/MergePullRequest.png]]
 
-Once this is done its we no longer need the feature branch and it can be deleted.
+Once this is done the feature branch is no longer needed and it can be deleted.
 
 [[images/DeleteBranch.png]] 
 
