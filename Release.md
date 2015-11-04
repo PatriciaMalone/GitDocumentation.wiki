@@ -1,6 +1,6 @@
-Release Process Holder
+# Release Process#
 
-# Visual Studio #
+## Visual Studio ##
 
 This is the procedure for creating a release
 
@@ -32,6 +32,8 @@ Build install zips
 
 Commit these changes using TGIT | Commit
 Push these changes to the origin. TGIT | Push
+
+## On GitHub##
 
 On GitHub we need to do the following
 
