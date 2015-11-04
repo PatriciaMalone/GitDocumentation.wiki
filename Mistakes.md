@@ -1,4 +1,4 @@
-Holder for mistakes and corrections
+## Mistakes and corrections ##
 
 * [Reverting Local Changes](RevertLocal) Prior to a commit.
 
@@ -8,4 +8,6 @@ Holder for mistakes and corrections
 
 * [Pull request from wrong branch](WrongPull)
 
+
+***
 [Home](Home)
