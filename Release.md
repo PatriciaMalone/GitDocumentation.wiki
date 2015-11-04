@@ -55,7 +55,7 @@ Push these changes to the origin. TGIT | Push
 
 ## On GitHub##
 
-[ongithub]
+[[ongithub]]
 
 On GitHub we need to do the following
 
