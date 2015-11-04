@@ -18,7 +18,7 @@ Update version numbers
 
 Push 'release/v15.9.5' branch to origin.
 
-[Click Here for actions on GitHub](ongithub)
+[Click Here for actions on GitHub](Release#on-github)
 
 ## Visual Studio ##
 
@@ -54,8 +54,6 @@ Commit these changes using TGIT | Commit
 Push these changes to the origin. TGIT | Push
 
 ## On GitHub##
-
-[[On GitHub|ongithub]]
 
 On GitHub we need to do the following
 
