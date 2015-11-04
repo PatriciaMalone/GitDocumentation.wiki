@@ -7,7 +7,7 @@ Once a point is reached that the develop branch is ready for release, the follow
 ## Netbeans##
 
 Create a release branch locally based on the up to date dev branch.  
-Name it 'release/v15.9.5' for exapmple.
+Name it 'release/v15.9.5' for example.
 
 **Creation of the release branch is now complete.**
 
