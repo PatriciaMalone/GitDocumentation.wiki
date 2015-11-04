@@ -28,7 +28,7 @@ The Start Release  call the following git commands for you.
 Now make the final changes for the release (Update version number)
 Make that final change. 
 
-Build code
+Build code  
 Build install zips
 
 Commit these changes using TGIT | Commit
