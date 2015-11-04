@@ -6,8 +6,7 @@ This is the procedure for creating a release
 
 Once a point is reached that the develop branch is ready for release, the following process should be carried out.
 
-**Note: No futher pull requests to origin/develop should occur until this process is complete**
-
+**Note: No further pull requests to origin/develop should occur until the release branch is created.**
 
 TGit | Start New Release
 
@@ -23,6 +22,8 @@ The Start Release  call the following git commands for you.
 	git pull
 
 	git checkout -b release/v15.9.5
+
+**Creation of the release branch is now complete.**
 
 Now make the final changes for the release (Update version number)
 Make that final change. 
@@ -54,11 +55,10 @@ base: master compare: release\v15.9.5
 [[images/MergeReleaseToMaster.png]]
 
 [[images/MergeReleaseToMaster2.png]]
-Confirm Merge
-DO Not Delete Branch
+Confirm Merge  
+**DO Not** Delete Branch
 
-
-Open Pull Request
+Open Pull Request  
 base: development compare: release\v15.9.5
 [[images/MergeReleaseToDevelop.png]]
 [[images/MergeReleaseToDevelop2.png]]
@@ -77,21 +77,16 @@ Select 'Draft a new Release'
 Tag: V15.9.2 on **Master** **- NB must be master**
 [[images/TagRelease.png]]
 
-Add a comment
-Publish Release
-
-Possibley add the list of issues included in this release
+Add a comment  
+Publish Release  
+Possibly add the list of issues included in this release
 
 Add the zip files
 
-Delete release/v15.9.5 branch on GitHub
+Delete 'release/v15.9.5' branch on GitHub
 
-Go back to Visual Studio 
-Delete local repository release/v15.9.5 branch
+Go back to the IDE and delete the local repository 'release/v15.9.5' branch
 
 [images/[DeleteLocalReleaseBranch.png]]
- 
- 
-
 
 [Home](Home)
