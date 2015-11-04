@@ -18,7 +18,7 @@ Update version numbers
 
 Push 'release/v15.9.5' branch to origin.
 
-[Click Here for actions on GitHub](edit|ongithub)
+[Click Here for actions on GitHub](Release|ongithub)
 
 ## Visual Studio ##
 
