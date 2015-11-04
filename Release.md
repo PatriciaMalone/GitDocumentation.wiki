@@ -14,6 +14,7 @@ Name it 'release/v15.9.5' for example.
 Update version numbers 
 
 * **ePortal**: Update version numbers in **appversion.properties** in root, and **AppVersion.java** in the portalserv package.
+
 * **API**: Update version number in **WebServicesProps.xml** in the conf directory under WEB-INF
 
 Commit changes.
