@@ -14,8 +14,8 @@ Enter release version
 [[images/StartNewRelease2.png]]
 e.g. v15.9.5
 
-[[images/StartNewReleaseResponse.png]]
-The Start Release  call the following git commands for you.
+[[images/StartNewReleaseResponse.png]]  
+The 'Start Release' calls the following git commands for you.
 
 	git checkout develop
 
@@ -44,7 +44,7 @@ On GitHub we need to do the following
 * delete release branch
 
 
-Go to GitHub, It should look like this
+Go to GitHub, It should look like this:  
 [[images/GHRelease.png]]
 
 Open Pull Request, to merge release into origin/master by selecting 'Compare & pull request' button
