@@ -4,17 +4,21 @@
 
 This is the procedure for creating a release
 
-Once a point is reached that the develop branch is ready for release, the following process should be carried out.
-
+Once a point is reached that the develop branch is ready for release, the following process should be carried out.  
 **Note: No further pull requests to origin/develop should occur until the release branch is created.**
 
 TGit | Start New Release
 
 Enter release version
+
 [[images/StartNewRelease2.png]]
+
 e.g. v15.9.5
 
-[[images/StartNewReleaseResponse.png]]  
+Which produces the floowing output:
+
+[[images/StartNewReleaseResponse.png]]
+  
 The 'Start Release' calls the following git commands for you.
 
 	git checkout develop
@@ -25,13 +29,13 @@ The 'Start Release' calls the following git commands for you.
 
 **Creation of the release branch is now complete.**
 
-Now make the final changes for the release (Update version number)
+Now make the final changes for the release (Update version number)  
 Make that final change. 
 
 Build code  
 Build install zips
 
-Commit these changes using TGIT | Commit
+Commit these changes using TGIT | Commit  
 Push these changes to the origin. TGIT | Push
 
 ## On GitHub##
@@ -47,26 +51,46 @@ On GitHub we need to do the following
 Go to GitHub, It should look like this:  
 [[images/GHRelease.png]]
 
-Open a Pull Request, to merge the release branch into origin/master by selecting 'Compare & pull request' button
+Open a Pull Request, to merge the release branch into origin/master by selecting 'Compare & pull request' button  
 The pull request will open with the 'develop' branch as the base this needs to be changed to 'master'
 
 base: master compare: release\v15.9.5
 
 [[images/MergeReleaseToMaster.png]]
 
+***
+
 [[images/MergeReleaseToMaster2.png]]
+
 Confirm Merge  
 **DO Not** Delete Branch
 
-Open Pull Request  
+***
+
+Open another Pull Request.  
 base: development compare: release\v15.9.5
-[[images/MergeReleaseToDevelop.png]]
-[[images/MergeReleaseToDevelop2.png]]
-[[images/MergeReleaseToDevelop3.png]]
-[[images/MergeReleaseToDevelop4.png]]
-Merge pull request
-Confirm Merge
-Delete Branch
+
+[[images/MergeReleaseToDevelop.png]]  
+
+***
+
+[[images/MergeReleaseToDevelop2.png]]  
+
+***
+
+[[images/MergeReleaseToDevelop3.png]]  
+
+***
+
+[[images/MergeReleaseToDevelop3.png]]  
+
+***
+
+Merge pull request  
+Confirm Merge  
+Delete Branch  
+
+***
 
 Select Release
 [[images/GHReleaseSelect.png]]
@@ -74,7 +98,7 @@ Select Release
 Select 'Draft a new Release'
 [[images/SelectDraft.png]]
 
-Tag: V15.9.2 on **Master** **- NB must be master**
+Tag: V15.9.2 on **master** **- NB must be master**
 [[images/TagRelease.png]]
 
 Add a comment  
