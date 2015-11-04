@@ -1,11 +1,26 @@
 # Release Process#
-
-## Visual Studio ##
-
 This is the procedure for creating a release
 
 Once a point is reached that the develop branch is ready for release, the following process should be carried out.  
 **Note: No further pull requests to origin/develop should occur until the release branch is created.**
+
+## Netbeans##
+
+Create a release branch locally based on the up to date dev branch.  
+Name it 'release/v15.9.5'
+
+**Creation of the release branch is now complete.**
+
+Update version numbers 
+
+* **ePortal**: Udate numbers in **appversion.properties** in root, and **AppVersion.java** in the portalserv package.
+* **API**: Update numbers in **WebServicesProps.xml** in the conf directory under WEB-INF
+
+Push 'release/v15.9.5' branch to origin.
+
+[Click Here for actions on GitHub](edit|ongithub)
+
+## Visual Studio ##
 
 TGit | Start New Release
 
@@ -15,7 +30,7 @@ Enter release version
 
 e.g. v15.9.5
 
-Which produces the floowing output:
+Which produces the following output:
 
 [[images/StartNewReleaseResponse.png]]
   
@@ -40,13 +55,14 @@ Push these changes to the origin. TGIT | Push
 
 ## On GitHub##
 
+[ongithub]
+
 On GitHub we need to do the following
 
 * merge release/v15.9.5 into origin/master
 * merge release/v15.9.5 into origin/develop
 * tag origin/master
 * delete release branch
-
 
 Go to GitHub, It should look like this:  
 [[images/GHRelease.png]]
