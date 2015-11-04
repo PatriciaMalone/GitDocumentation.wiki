@@ -1,6 +1,6 @@
 ## Description of recommended file structure for holding local repositories##
 
-### ePortal Projects###
+### ePortal / API Projects###
 
 Maintain case sensitivity in all directory names. This is specific to ePortal because of certain project dependencies that will be created in Netbeans.
 
