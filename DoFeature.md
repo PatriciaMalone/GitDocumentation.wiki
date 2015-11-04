@@ -15,10 +15,13 @@ Select 'Start new feature' this will prompt you to enter a Feature name (this wi
 
 This calls Tortoise git with the following git commands
     
-git checkout develop  
-git pull 
-git checkout -b feature/[featurename] develop
+	git checkout develop  
+	git pull 
+	git checkout -b feature/[featurename] develop
 
+
+**NB - The develop branch contains the code for the current release if you are developing code for a future release, then DO NOT use Start Feature you will need to create a feature branch off the branch for the future release.
+**
 
 The system is now ready to start developing the feature/issue as normal, changing files, adding files etc.
 
@@ -89,6 +92,9 @@ TGIT | Push ..
 
 Go to GitHub to do [Code review process](CodeReview)
 
+Once the feature branch has been merged into the develop branch on the origin (GitHub) and has been deleted it can be deleted from your local repository.
 
+
+ 
 
 [Home](Home)

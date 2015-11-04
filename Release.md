@@ -1,3 +1,95 @@
 Release Process Holder
 
+# Visual Studio #
+
+This is the procedure for creating a release
+
+Once a point is reached that the develop branch is ready for release, the following process should be carried out.
+
+**Note: No futher pull requests to origin/develop should occur until this process is complete**
+
+
+TGit | Start New Release
+
+Enter release version
+[[images/StartNewRelease2.png]]
+e.g. v15.9.5
+
+[[images/StartNewReleaseResponse.png]]
+The Start Release  call the following git commands for you.
+
+	git checkout develop
+
+	git pull
+
+	git checkout -b release/v15.9.5
+
+Now make the final changes for the release (Update version number)
+Make that final change. 
+
+Build code
+Build install zips
+
+Commit these changes using TGIT | Commit
+Push these changes to the origin. TGIT | Push
+
+On GitHub we need to do the following
+
+* merge release/v15.9.5 into origin/master
+* merge release/v15.9.5 into origin/develop
+* tag origin/master
+* delete release branch
+
+
+Go to GitHub, It should look like this
+[[images/GHRelease.png]]
+
+Open Pull Request, to merge release into origin/master by selecting 'Compare & pull request' button
+The pull request will open with develop as the base this needs to change to Master
+
+base: master compare: release\v15.9.5
+
+[[images/MergeReleaseToMaster.png]]
+
+[[images/MergeReleaseToMaster2.png]]
+Confirm Merge
+DO Not Delete Branch
+
+
+Open Pull Request
+base: development compare: release\v15.9.5
+[[images/MergeReleaseToDevelop.png]]
+[[images/MergeReleaseToDevelop2.png]]
+[[images/MergeReleaseToDevelop3.png]]
+[[images/MergeReleaseToDevelop4.png]]
+Merge pull request
+Confirm Merge
+Delete Branch
+
+Select Release
+[[images/GHReleaseSelect.png]]
+
+Select 'Draft a new Release'
+[[images/SelectDraft.png]]
+
+Tag: V15.9.2 on **Master** **- NB must be master**
+[[images/TagRelease.png]]
+
+Add a comment
+Publish Release
+
+Possibley add the list of issues included in this release
+
+Add the zip files
+
+Delete release/v15.9.5 branch on GitHub
+
+Go back to Visual Studio 
+Delete local repository release/v15.9.5 branch
+
+[images/[DeleteLocalReleaseBranch.png]]
+ 
+ 
+
+
 [Home](Home)
