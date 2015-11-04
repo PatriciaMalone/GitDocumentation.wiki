@@ -6,4 +6,6 @@ Holder for mistakes and corrections
 
 * [Reverting a file or files to the state in a previous commit](RevertToPrevious).
 
+* [Pull request from wrong branch](WrongPull)
+
 [Home](Home)
