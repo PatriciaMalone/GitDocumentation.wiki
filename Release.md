@@ -7,14 +7,16 @@ Once a point is reached that the develop branch is ready for release, the follow
 ## Netbeans##
 
 Create a release branch locally based on the up to date dev branch.  
-Name it 'release/v15.9.5'
+Name it 'release/v15.9.5' for exapmple.
 
 **Creation of the release branch is now complete.**
 
 Update version numbers 
 
-* **ePortal**: Udate numbers in **appversion.properties** in root, and **AppVersion.java** in the portalserv package.
-* **API**: Update numbers in **WebServicesProps.xml** in the conf directory under WEB-INF
+* **ePortal**: Update version numbers in **appversion.properties** in root, and **AppVersion.java** in the portalserv package.
+* **API**: Update version number in **WebServicesProps.xml** in the conf directory under WEB-INF
+
+Commit changes.
 
 Push 'release/v15.9.5' branch to origin.
 
