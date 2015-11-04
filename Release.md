@@ -47,8 +47,8 @@ On GitHub we need to do the following
 Go to GitHub, It should look like this:  
 [[images/GHRelease.png]]
 
-Open Pull Request, to merge release into origin/master by selecting 'Compare & pull request' button
-The pull request will open with develop as the base this needs to change to Master
+Open a Pull Request, to merge the release branch into origin/master by selecting 'Compare & pull request' button
+The pull request will open with the 'develop' branch as the base this needs to be changed to 'master'
 
 base: master compare: release\v15.9.5
 
