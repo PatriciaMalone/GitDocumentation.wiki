@@ -17,7 +17,7 @@ When ready to commit add a meaningful message.
 
 [[images/NBCommitMessage.png]]
 
-Prior to pushing feature to GitHub origin. Switch to dev branch.
+Prior to pushing feature to GitHub origin. Switch to dev branch. Pull origin/dev to get the latest changes.
 
 [[images/NBPullOriginDev.png]]
 
