@@ -3,15 +3,6 @@
 GitHub provides a URL for each repository on the repositories Home page. It is usually located in the right hand side tool bar.
 
 It is titled **HTTPS** clone URL. There is an option to copy it to the clipboard.
-
-###GitHub Desktop###
-* Click on the '+' on the top left of the interface.
-*  Select the company enterprise GitHub to work from.
-* Choose the clone tab.
-* You will be presented with a list of repositories that you have been assigned collaborator role on.
-* Select the repository you wish to clone.
-* Choose where to locate the cloned repository.
-* Click the 'Tick' to complete the cloning process.
  
 ###Netbeans###
 
@@ -25,19 +16,6 @@ It is titled **HTTPS** clone URL. There is an option to copy it to the clipboard
 * Tick the boxes to select which branches to clone. Click Next.
 * Click Finish
 * Netbeans will attempt to open the project automatically if you have chosen that option.
-
-###GitGui###
-
-* Start GitGui.
-* Choose Clone Existing Repository.
-* Enter the Repository URL to Source location field.
-* Select where to clone the repository into. (Local directory)
-* Click Clone.
-
-###GitBash###
-* Open a GitBash Command line box in the directory that you wish to clone the repository to. (Local directory)
-* Type git clone &lt;url&gt;. Where &lt;url&gt; is the URL of the desired repository.
-
 
 ###Visual Studio###
 
@@ -54,4 +32,26 @@ In Visual Studio, on the Team Explorer tab
 *  Once this is done click the Clone button. 
 
 [[/images/VSClone.png]]
+
+###GitGui###
+
+* Start GitGui.
+* Choose Clone Existing Repository.
+* Enter the Repository URL to Source location field.
+* Select where to clone the repository into. (Local directory)
+* Click Clone.
+
+###GitBash###
+* Open a GitBash Command line box in the directory that you wish to clone the repository to. (Local directory)
+* Type git clone &lt;url&gt;. Where &lt;url&gt; is the URL of the desired repository.
+
+###GitHub Desktop###
+* Click on the '+' on the top left of the interface.
+*  Select the company enterprise GitHub to work from.
+* Choose the clone tab.
+* You will be presented with a list of repositories that you have been assigned collaborator role on.
+* Select the repository you wish to clone.
+* Choose where to locate the cloned repository.
+* Click the 'Tick' to complete the cloning process.
+
 [Home](Home)
