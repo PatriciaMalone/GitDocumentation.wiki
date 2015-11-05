@@ -18,4 +18,20 @@ Right click on the selected file history, Choose revert file. The file will be i
 
 You can choose to revert all or part of the committed changes by selecting multiple files.
 
+### Visual Studio ###
+
+TGIT | Show log
+
+Select from the list the commit you wish to revert
+
+Right click
+
+Select 'Revert change by this commit' 
+
+[[images/VSRevertCommit.png]]
+
+The changes need to be recommited 
+
+
+
 [Home](Home)
