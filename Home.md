@@ -14,7 +14,7 @@
 * [The 'Hotfix' process](Hotfix)
 
 ###Common problems and how to correct them###
-* [Mistakes and corrections](Mistakes)
+* [Problems and corrections](Mistakes)
 
 ### Frequently Asked Questions###
 * [FAQ](FAQ)
