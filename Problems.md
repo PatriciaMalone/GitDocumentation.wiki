@@ -11,5 +11,7 @@ Prior to a commit.
 
 * [Deleting a branch](DeleteBranch)
 
+* [Resolving binary conflicts](BinaryConflicts)
+
 ***
 [Home](Home)
