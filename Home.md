@@ -13,7 +13,7 @@
 * [The release process](Release)
 * [The 'Hotfix' process](Hotfix)
 
-###Common mistakes and how to correct them###
+###Common problems and how to correct them###
 * [Mistakes and corrections](Mistakes)
 
 ### Frequently Asked Questions###
