@@ -11,6 +11,6 @@ Essentially all software releases are built from code in the master branch. Almo
 
 We will implement a process involving feature branches. Feature branches will contain (Normally) a coding solution for a single issue. The feature branch will be named after the issue number for clarity. Feature branches are derived from the dev branch. Feature branches keep work isolated from the main dev branch reducing the risk of breaking builds. Before a feature branch is integrated into dev a [code review](CodeReview) process is completed.
 
-From time to time the dev branch is merged into the master branch prior to a release. The release process is documented [here.](Release)
+From time to time the dev branch is merged into the master branch prior to a release via release branch. The release process is documented [here.](Release)
 
 [Home](Home)
