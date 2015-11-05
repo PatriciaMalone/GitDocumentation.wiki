@@ -48,8 +48,7 @@ This calls Tortoise git with the following git commands
 	git checkout -b feature/[featurename] develop
 
 
-**NB - The develop branch contains the code for the current release if you are developing code for a future release, then DO NOT use Start Feature you will need to create a feature branch off the branch for the future release.
-**
+_**NB - The develop branch contains the code for the current release if you are developing code for a future release, then DO NOT use Start Feature you will need to create a feature branch off the branch for the future release.**_
 
 The system is now ready to start developing the feature/issue as normal, changing files, adding files etc.
 
@@ -89,6 +88,7 @@ Now select TGit | Commit
 **Now do some local merging before pushing changes to GitHub**
 
 checkout develop
+
 [[images/CheckoutDev.png]]
 
 Pull any changes on develop from GitHub to local repository
