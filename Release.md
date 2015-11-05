@@ -6,18 +6,16 @@ Once a point is reached that the develop branch is ready for release, the follow
 
 ## Netbeans##
 
-Create a release branch locally based on the up to date dev branch.  
-Name it 'release/v15.9.5' for example.
+Create a release branch locally based on the up to date dev branch. Note: a release branch must be made in both ePortal and API repositories.   
+Name both 'release/v15.9.5' for example.
 
-**Creation of the release branch is now complete.**
+**Creation of the release branch is now complete.** Pull requests to origin/develop may resume.
 
-Update version numbers 
+Update version numbers in the release branch.
 
-* **ePortal**: Update version numbers in **appversion.properties** in root, and **AppVersion.java** in the portalserv package.
+* **ePortal**: Update version numbers in **appversion.properties** in root, and **AppVersion.java** in the portalserv package. Commit the changes with an appropriate commit message.
 
-* **API**: Update version number in **WebServicesProps.xml** in the conf directory under WEB-INF
-
-Commit changes.
+* **API**: Update version number in **WebServicesProps.xml** in the conf directory under WEB-INF. Commit the changes with an appropriate commit message.
 
 Push 'release/v15.9.5' branch to origin.
 
@@ -45,7 +43,7 @@ The 'Start Release' calls the following git commands for you.
 
 	git checkout -b release/v15.9.5
 
-**Creation of the release branch is now complete.**
+**Creation of the release branch is now complete.** Pull requests to origin/develop may resume.
 
 Now make the final changes for the release (Update version number)  
 Make that final change. 
