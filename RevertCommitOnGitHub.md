@@ -4,7 +4,7 @@
 
 * Go to the repository on GitHub
 
-* Select commits on the branch you wish to revet the commit on
+* Select commits on the branch you wish to revert the commit on
 
 * Navigate to pull request you wish to revert
 
