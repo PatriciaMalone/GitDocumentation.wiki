@@ -13,5 +13,8 @@ Prior to a commit.
 
 * [Resolving binary conflicts](BinaryConflicts)
 
+* [Revert a previous commit on GitHub](RevertCommitonGitHub)
+
+
 ***
 [Home](Home)
