@@ -124,8 +124,6 @@ Add the zip files
 
 Delete 'release/v15.9.5' branch on GitHub
 
-Go back to the IDE and delete the local repository 'release/v15.9.5' branch
-
-[[images/DeleteLocalReleaseBranch.png]]
+[Delete the local branch](DeleteBranch)
 
 [Home](Home)
