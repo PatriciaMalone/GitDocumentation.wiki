@@ -1,4 +1,4 @@
-##Starting a new feature/issue ##
+##Starting a new feature / issue ##
 
  
 ###Netbeans###
