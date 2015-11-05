@@ -6,7 +6,7 @@
 
 * Select commits on the branch you wish to revet the commit on
 
-* Naviage to pull request you wish to revert
+* Navigate to pull request you wish to revert
 
 * Select Revert Button
 
