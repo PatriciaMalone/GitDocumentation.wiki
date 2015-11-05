@@ -37,5 +37,9 @@
 
 [[images/OpenPullRequestForRevert.png]]
 
+----------
+
+[[images/ConfirmMerge.png]]
+
 ***
 [Home](Home)
