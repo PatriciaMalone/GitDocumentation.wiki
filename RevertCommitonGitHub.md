@@ -17,11 +17,23 @@
 * Confirm Merge
 
 
+----------
+
+
 [[images/SelectCommits.png]] 
+
+----------
+
 
 [[images/SelectPullRequest.png]]
 
+----------
+
+
 [[images/SelectRevert.png]]
+
+----------
+
 
 [[images/OpenPullRequestForRevert.png]]
 
