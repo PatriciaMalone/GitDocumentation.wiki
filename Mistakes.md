@@ -9,6 +9,7 @@ Prior to a commit.
 
 * [Pull request from wrong branch](WrongPull)
 
+* [Deleting a branch](DeleteBranch)
 
 ***
 [Home](Home)
