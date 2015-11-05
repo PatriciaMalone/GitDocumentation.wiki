@@ -120,7 +120,7 @@ TGIT | Push ..
 
 Go to GitHub to do [Code review process](CodeReview)
 
-Once the feature branch has been merged into the develop branch on the origin (GitHub) and has been deleted it can be deleted from your local repository.
+Once the feature branch has been merged into the develop branch on the origin (GitHub) and has been deleted it can be [deleted from your local repository](DeleteBranch).
 
 
  
