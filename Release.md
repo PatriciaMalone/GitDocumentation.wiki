@@ -1,8 +1,24 @@
 # Release Process#
+
 This is the procedure for creating a release
 
 Once a point is reached that the develop branch is ready for release, the following process should be carried out.  
 **Note: No further pull requests to origin/develop should occur until the release branch is created.**
+
+###Process###
+* Checkout develop
+* Pull from develop
+* Create release branch -releaseno
+* Make final changes - Update version number pehaps
+* Commit changes
+* Do build and create install files
+* Push to GitHub
+* Go to GitHub
+* Merge release/releaseno into origin/master via pull request
+* Merge release/releaseno into origin/develop via pull request
+* Tag origin/master
+* Delete release branch
+
 
 ## Netbeans##
 

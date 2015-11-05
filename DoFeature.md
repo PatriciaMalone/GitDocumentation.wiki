@@ -1,6 +1,18 @@
 ##Starting a new feature / issue ##
 
- 
+###Process###
+* Create feature banch off develop (or sub branch of develop)
+* Make your code changes
+* Review your changes 
+* Commit to local repository
+* Pull before you push (this should become your mantra)
+* Merge any conflicts
+* Push to origin
+* Request code review, via a pull request 
+* Merge your changes on origin via the pull request after code review  has finished
+* Delete feature branch 
+
+
 ###Netbeans###
 
 Create a new branch off dev using the menu option. Name the branch after an Issue that is assigned to you. Try to keep one issue per branch unless unavoidable.
