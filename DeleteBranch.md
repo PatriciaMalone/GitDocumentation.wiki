@@ -22,4 +22,10 @@ Go back to the IDE and delete the local repository 'release/v15.9.5' branch
 
 [[images/DeleteLocalReleaseBranch.png]]
 
+To do this you need to be on the 'develop' branch
+You also need to go a TGIT | Pull to get the changes that you have just made on GitHub. Otherwise the following error may occur.
+
+[[images/DeleteBranchError.png]]
+
+
 [Home](Home)

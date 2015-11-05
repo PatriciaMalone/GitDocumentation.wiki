@@ -77,7 +77,12 @@ base: master compare: release\v15.9.5
 
 [[images/MergeReleaseToMaster2.png]]
 
+***
 Confirm Merge  
+
+[[images/ConfirmMerge.png]]
+***
+
 **DO Not** Delete Branch
 
 ***

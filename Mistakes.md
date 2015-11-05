@@ -11,5 +11,5 @@ Prior to a commit.
 
 * [Deleting a branch](DeleteBranch)
 
-***
-[Home](Home)
+* [Revert a previous commit on GitHub](RevertCommitonGitHub)
+
