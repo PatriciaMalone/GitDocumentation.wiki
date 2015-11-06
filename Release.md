@@ -5,7 +5,7 @@ This is the procedure for creating a release
 Once a point is reached that the develop branch is ready for release, the following process should be carried out.  
 **Note: No further pull requests to origin/develop should occur until the release branch is created.**
 
-###Process###
+###Process Summary###
 * Checkout develop
 * Pull from develop
 * Create release branch -releaseno
