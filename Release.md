@@ -9,13 +9,14 @@ Once a point is reached that the develop branch is ready for release, the follow
 * Checkout develop
 * Pull from develop
 * Create release branch -releaseno
-* Make final changes - Update version number pehaps
-* Commit changes
-* Do build and create install files
-* Push to GitHub
+* Make final changes - Update version number perhaps
+* Commit changes to local release branch
+* Push local release branch to GitHub
 * Go to GitHub
 * Merge release/releaseno into origin/master via pull request
 * Merge release/releaseno into origin/develop via pull request
+* Pull master to local build machine
+* Do build and create install files from master
 * Tag origin/master
 * Delete release branch
 
