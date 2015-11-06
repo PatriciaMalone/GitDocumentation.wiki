@@ -14,7 +14,7 @@ Select the correct branch in 'local', right click and select 'Delete branch'
 
 [[/images/NBDeleteSelectedBranch.png]]
 
-If you need to delete a remote branch select the correct branch in 'remote'. Some branches on GitHub may be protected, preventing deletion. (i.e. master and dev)
+If you need to delete a remote branch [select the correct branch in on GitHub](DeleteBranch#on-github). Some branches on GitHub may be protected, preventing deletion. (i.e. master and dev)
 
 ### Visual Studio###
 
