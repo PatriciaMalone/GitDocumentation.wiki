@@ -27,5 +27,15 @@ You also need to go a TGIT | Pull to get the changes that you have just made on 
 
 [[images/DeleteBranchError.png]]
 
+## GitHub ##
+
+Select 'Branches'.
+
+[[images/GH_DeleteBranch.png]]
+
+Select the 'Bin' symbol for the branch.
+
+[[images/GH_DeleteBranchSelect.png]]
+
 
 [Home](Home)
