@@ -39,5 +39,6 @@ Select the 'Bin' symbol for the branch.
 
 [[images/GH_DeleteBranchSelect.png]]
 
+Some branches on GitHub may be protected, preventing deletion. (i.e. master and dev) This is indicated above by the grey shield symbol.
 
 [Home](Home)
