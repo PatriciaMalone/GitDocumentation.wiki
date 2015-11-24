@@ -18,7 +18,7 @@ The reviewers will received an email notification requesting a code review.
 
 For simple cases reviewers can do the comparison on GitHub. For more complex cases the reviewer will pull the feature from the branch on GitHub and use their local IDE to carry out the review . 
 
-The reviewer can add comments on GitHub. All comments are notified to the developer automatically via email. If more work is required the developer can make changes, fix code locally, and commit to the local feature branch, and push again to GitHub.
+The reviewer can add comments on GitHub. All comments are notified to the developer automatically via email. If more work is required the developer can make changes, fix code locally, and commit to the local feature branch, and push again to GitHub. Reviewers comments should clearly indicate their assent / dissent to the merge being completed. Please make these comments as informative as possible.
 
 When the code review process is complete, the  feature can be merged into the develop branch on GitHub.
 
