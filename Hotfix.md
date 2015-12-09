@@ -12,9 +12,9 @@ The process for a hotfix is as follows
 
 TGit | Start Hotfix
 
-[[images/StartNewHotFix.png]]
+[[images/StartNewHotfix.png]]
 
-[[images/StartNewHotFixResponse.png]]
+[[images/StartNewHotfixResponse.png]]
 
 Make changes for the hotfix, and update you version file number.
 
