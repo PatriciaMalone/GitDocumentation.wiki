@@ -12,4 +12,21 @@ Choose which branch the commit should be reverted from. This adds a new commit t
 
 [[images/NBGitRevertCommit2.png]]
 
+
+### Visual Studio ###
+
+TGIT | Show log
+
+Select from the list the commit you wish to revert
+
+Right click
+
+Select 'Revert change by this commit' 
+
+[[images/VSRevertCommit.png]]
+
+The changes need to be recommitted
+
+[[images/VSRevertCommit2.png]]
+
 [Home](Home)

@@ -22,15 +22,7 @@ You can choose to revert all or part of the committed changes by selecting multi
 
 TGIT | Show log
 
-Select from the list the commit you wish to revert
-
-Right click
-
-Select 'Revert change by this commit' 
-
-[[images/VSRevertCommit.png]]
-
-The changes need to be recommited 
+ 
 
 
 
