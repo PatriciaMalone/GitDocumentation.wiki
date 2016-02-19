@@ -64,6 +64,9 @@ _**NB - The develop branch contains the code for the current release if you are 
 
 The system is now ready to start developing the feature/issue as normal, changing files, adding files etc.
 
+
+**Please Note, it is not advisable to use TGIT | Finish Feature as we are using GitHub, which handles the closing of a feature differently**
+
 In the example below I’ve changed 2 files
 PropertiesWnd.cpp and TMTest2.cpp, and added a new file mynotes.txt that I don't want to become part of the repository. The Solution explorer shows 2 red ticks indicating that these files have changed.  
 
